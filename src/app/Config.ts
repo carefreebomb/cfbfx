@@ -13,6 +13,11 @@ class Config {
         secret: this.requireEnv("DISCORD_BOT_SECRET")
     }
 
+    public readonly lhm = {
+        mainPC: this.requireEnv("LHM_MAIN_PC"),
+        streamPC: ""
+    }
+
     public readonly obs = {
         host: process.env.OBS_HOST ?? "127.0.0.1",
         port: Number(process.env.OBS_PORT ?? 4455),
