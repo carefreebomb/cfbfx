@@ -2,8 +2,8 @@ import { LibreHardwareMonitor } from "../integrations/LibreHardwareMonitor.js";
 import { OBSSocket } from "./OBSSocket.js";
 import { TwitchClient } from "../twitch/TwitchClient.js";
 import { WebServer } from "./WebServer.js";
+import { Util } from "../util/Util.js";
 import logger from "./Logger.js";
-
 import config from "./Config.js";
 
 export default class CFBFX {
@@ -12,7 +12,6 @@ export default class CFBFX {
     private twitch: TwitchClient;
     private lhm: LibreHardwareMonitor;
     
-
     constructor() {
         logger.asciiBanner();
         //this.webserver = new WebServer();
